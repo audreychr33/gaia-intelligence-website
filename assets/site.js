@@ -17,3 +17,10 @@ for (const button of document.querySelectorAll("[data-copy]")) {
     }
   });
 }
+
+// Ter-AX menu: closes on a click outside or on Escape (27/11/2026)
+for (const menu of document.querySelectorAll(".nav-drop")) {
+  document.addEventListener("click", (event) => { if (menu.open && !menu.contains(event.target)) menu.open = false; });
+  document.addEventListener("keydown", (event) => { if (event.key === "Escape" && menu.open) { menu.open = false; menu.querySelector("summary").focus(); } });
+  for (const link of menu.querySelectorAll(".drop-panel a")) link.addEventListener("click", () => { menu.open = false; });
+}
