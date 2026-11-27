@@ -175,3 +175,23 @@ figcaption { color:var(--muted); font-size:12px; line-height:1.5; margin-top:10p
  .drop-panel { position:fixed; top:auto; left:12px; right:12px; transform:none; width:auto; margin-top:12px; }
 }
 @media (max-width:550px) { .feature-cards, .uc-cards, .method-grid { grid-template-columns:1fr; } }
+
+/* owner review 27/11/2026: larger feature cards, video with controls, orthophoto hero, final call to action */
+.feature-cards { grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.feature-cards img { height:auto; aspect-ratio:16/9; object-fit:cover; object-position:center; }
+.feature-cards article div { padding:18px 20px 22px; }
+.feature-cards h3 { font-size:17px; }
+.feature-cards p { font-size:14px; }
+.tour-video video { display:block; width:100%; height:auto; border-radius:12px; border:1px solid #c9d3da; box-shadow:0 24px 60px #07111b38; background:#03111a; }
+.hero-shot { margin:0; }
+.hero-shot figcaption, .tour-video figcaption { font-size:11.5px; }
+.hero-shot figcaption { color:var(--muted); margin-top:8px; text-align:right; }
+.final-cta { padding:20px 0 62px; }
+.cta-box { text-align:center; padding:54px 28px; border:1px solid #1f3d49; border-radius:16px; background:radial-gradient(ellipse at 50% 0%,#12424a66,transparent 70%),#081a24; }
+.cta-box h2 { margin-bottom:14px; }
+.cta-box p { color:#cbd7e0; max-width:620px; margin:0 auto 24px; font-size:15px; line-height:1.7; }
+.cta-box .fine { color:var(--muted); font-size:12.5px; margin:14px 0 0; }
+@media (max-width:1100px) { .feature-cards { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:550px) { .feature-cards { grid-template-columns:1fr; } }
+.cta-box .fine { margin:14px auto 0; }
+.tx-hero h1 { font-size:clamp(36px,3.5vw,50px); }
