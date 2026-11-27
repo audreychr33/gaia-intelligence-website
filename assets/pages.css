@@ -195,3 +195,23 @@ figcaption { color:var(--muted); font-size:12px; line-height:1.5; margin-top:10p
 @media (max-width:550px) { .feature-cards { grid-template-columns:1fr; } }
 .cta-box .fine { margin:14px auto 0; }
 .tx-hero h1 { font-size:clamp(36px,3.5vw,50px); }
+
+/* product video: own play/pause control, no browser control bar (owner 27/11/2026) */
+.tour-frame { position:relative; }
+.tour-play { position:absolute; left:16px; bottom:16px; width:44px; height:44px; border-radius:50%; border:1px solid #ffffff40; background:#07111bcc; color:#fff; display:grid; place-items:center; cursor:pointer; backdrop-filter:blur(6px); transition:background .2s, transform .2s; }
+.tour-play:hover { background:#0b2a22; transform:scale(1.06); }
+.tour-play:focus-visible { outline:2px solid #3ddc97; outline-offset:3px; }
+.tour-play svg { width:20px; height:20px; fill:currentColor; }
+.tour-play .i-pause, .tour-play.playing .i-play { display:none; }
+.tour-play.playing .i-pause { display:block; }
+.tour-video video { cursor:pointer; }
+
+/* Ter-AX logo (same mark as the platform), owner 27/11/2026 */
+.tx-lockup { display:flex; align-items:center; gap:14px; margin-bottom:22px; }
+.tx-lockup .tx-mark { width:52px; height:52px; padding:9px; border:1px solid #1f9d6340; border-radius:14px; background:#1f9d630f; color:#3ddc97; box-sizing:border-box; }
+.tx-lockup strong { display:block; font-size:26px; line-height:1.1; letter-spacing:-.02em; }
+.tx-lockup strong em { font-style:normal; color:#1f9d63; }
+.tx-lockup small { display:block; margin-top:3px; font-size:11.5px; letter-spacing:.14em; text-transform:uppercase; color:#5b6673; }
+.product-title h3.tx-name { display:flex; align-items:center; gap:10px; }
+.product-title h3.tx-name .tx-mark { width:32px; height:32px; color:#3ddc97; flex:none; }
+.plan-pro .plan-price { flex:1; }
