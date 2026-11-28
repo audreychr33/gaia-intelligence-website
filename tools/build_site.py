@@ -90,9 +90,9 @@ def head(lang, page, title, description):
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png">
-  <link rel="stylesheet" href="/assets/typography.css">
-  <link rel="stylesheet" href="/assets/index.css">
-  <link rel="stylesheet" href="/assets/pages.css">
+  <link rel="stylesheet" href="/assets/typography.css?v=20261128">
+  <link rel="stylesheet" href="/assets/index.css?v=20261128">
+  <link rel="stylesheet" href="/assets/pages.css?v=20261128">
 </head>
 <body>
 <a class="skip-link" href="#top">{T[lang]['skip']}</a>
@@ -125,7 +125,7 @@ def footer(lang):
     <div class="partner"><a href="https://spacebic.cy" target="_blank" rel="noopener noreferrer" aria-label="Space BIC by ERATOSTHENES CoE"><img src="/assets/spacebic-logo.png" alt="Space BIC by ERATOSTHENES CoE" width="210" loading="lazy"></a><p>{t['spacebic']}</p></div>
   </div>
 </footer>
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js?v=20261128" defer></script>
 </body>
 </html>
 '''
