@@ -90,9 +90,9 @@ def head(lang, page, title, description):
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
   <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png">
-  <link rel="stylesheet" href="/assets/typography.css">
-  <link rel="stylesheet" href="/assets/index.css">
-  <link rel="stylesheet" href="/assets/pages.css">
+  <link rel="stylesheet" href="/assets/typography.css?v=20261128">
+  <link rel="stylesheet" href="/assets/index.css?v=20261128">
+  <link rel="stylesheet" href="/assets/pages.css?v=20261128">
 </head>
 <body>
 <a class="skip-link" href="#top">{T[lang]['skip']}</a>
@@ -125,7 +125,7 @@ def footer(lang):
     <div class="partner"><a href="https://spacebic.cy" target="_blank" rel="noopener noreferrer" aria-label="Space BIC by ERATOSTHENES CoE"><img src="/assets/spacebic-logo.png" alt="Space BIC by ERATOSTHENES CoE" width="210" loading="lazy"></a><p>{t['spacebic']}</p></div>
   </div>
 </footer>
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js?v=20261128" defer></script>
 </body>
 </html>
 '''
@@ -165,7 +165,7 @@ HOME = {
         'p_intro': ('Two products with one aim: fewer surprises on the ground. Ter-AX brings together, in seconds, what public authorities '
                     'publish about a parcel. GAIA is being developed to combine satellite and ground-sensing data, to indicate what the maps cannot show.'),
         'tx_alt': 'Ter-AX official checks for a parcel, with identifying details blurred', 'live': 'Available', 'tx_kicker': 'Land &amp; site intelligence',
-        'tx_text': 'Analyse any parcel in Cyprus in seconds — free, no sign-up: the planning zone and building limits, the official checks, what is on it today and what is nearby.',
+        'tx_text': 'Analyse any parcel in Cyprus in seconds — free, no sign-up needed: the planning zone and building limits, the official checks, what is on it today and what is nearby. With a free account (Ter-AX One+), compare parcels, analyse adjoining parcels as one area, save your work and download PDF reports.',
         'tx_cta': 'Discover Ter-AX', 'g_alt': 'Conceptual illustration of Earth Observation over a construction site', 'dev': 'In development',
         'g_kicker': 'Ground intelligence',
         'g_text': ('A space-enabled ground intelligence platform for construction and infrastructure. It combines Earth Observation with '
@@ -189,7 +189,7 @@ HOME = {
         'p_intro': ('Δύο προϊόντα με έναν στόχο: λιγότερες εκπλήξεις στο έδαφος. Το Ter-AX συγκεντρώνει σε λίγα δευτερόλεπτα όσα δημοσιεύουν '
                     'οι δημόσιες αρχές για ένα τεμάχιο. Το GAIA αναπτύσσεται για να συνδυάζει δορυφορικά δεδομένα και μετρήσεις εδάφους, ώστε να δείχνει ό,τι δεν φαίνεται στους χάρτες.'),
         'tx_alt': 'Επίσημοι έλεγχοι του Ter-AX για ένα τεμάχιο, με θολωμένα τα στοιχεία ταυτότητας', 'live': 'Διαθέσιμο', 'tx_kicker': 'Ανάλυση γης &amp; τεμαχίου',
-        'tx_text': 'Αναλύστε οποιοδήποτε τεμάχιο στην Κύπρο σε λίγα δευτερόλεπτα — δωρεάν, χωρίς εγγραφή: πολεοδομική ζώνη και όροι δόμησης, επίσημοι έλεγχοι, τι υπάρχει σήμερα και τι βρίσκεται κοντά.',
+        'tx_text': 'Αναλύστε οποιοδήποτε τεμάχιο στην Κύπρο σε λίγα δευτερόλεπτα — δωρεάν, χωρίς υποχρεωτική εγγραφή: πολεοδομική ζώνη και όροι δόμησης, επίσημοι έλεγχοι, τι υπάρχει σήμερα και τι βρίσκεται κοντά. Με δωρεάν λογαριασμό (Ter-AX One+), συγκρίνετε τεμάχια, αναλύστε όμορα τεμάχια ως ενιαία περιοχή, αποθηκεύστε τη δουλειά σας και κατεβάστε αναφορές PDF.',
         'tx_cta': 'Γνωρίστε το Ter-AX', 'g_alt': 'Εννοιολογική απεικόνιση παρατήρησης της Γης πάνω από εργοτάξιο', 'dev': 'Σε ανάπτυξη',
         'g_kicker': 'Πληροφορία για το έδαφος',
         'g_text': ('Πλατφόρμα πληροφορίας για το έδαφος από το διάστημα, για κατασκευές και υποδομές. Συνδυάζει την παρατήρηση της Γης με '
