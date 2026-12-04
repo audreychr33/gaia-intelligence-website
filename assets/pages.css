@@ -183,7 +183,7 @@ figcaption { color:var(--muted); font-size:12px; line-height:1.5; margin-top:10p
 @media (max-width:550px) { .feature-cards, .uc-cards, .method-grid { grid-template-columns:1fr; } }
 
 /* owner review 27/11/2026: larger feature cards, video with controls, orthophoto hero, final call to action */
-.feature-cards { grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px; }
+.feature-cards { grid-template-columns:repeat(4,minmax(0,1fr)); gap:18px; }
 .feature-cards img { height:auto; aspect-ratio:16/9; object-fit:cover; object-position:center; }
 .feature-cards article div { padding:18px 20px 22px; }
 .feature-cards h3 { font-size:17px; }
